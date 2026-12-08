@@ -28,10 +28,10 @@ O projeto foi construído com foco em performance, design responsivo e escalabil
 ## 🚀 Como rodar o projeto
 
 1. Clone o repositório:
-  - git clone https://github.com/seu-usuario/salgadosofabuloso-frontend.git
+  - git clone https://github.com/oRander/frontend-ofabuloso.git
 
 2. Acesse a pasta do projeto:
-  - cd salgadosofabuloso-frontend
+  - cd frontend-ofabuloso
 
 3. Instale as dependências:
   - npm install
@@ -53,6 +53,6 @@ O projeto foi construído com foco em performance, design responsivo e escalabil
 
 ## 👨‍💻 Autor
 Rander Carneiro  
-Desenvolvedor Front-end  
+Desenvolvedor de Software · [GitHub](https://github.com/oRander) · [LinkedIn](https://www.linkedin.com/in/randercarneiro/)
 
 
